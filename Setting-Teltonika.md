@@ -13,7 +13,12 @@
 setparam 10200:30;10205:30;10000:30;10005:30;10050:30;10055:30;10150:30;10155:30;10250:30;10255:30
 
 **Setting Input ACC/Ignition SOurce**
-  - catatan default menggunakan Power, harus diganti ke Digital Input
+  - catatan, default input ACC dengan mendeteksi External Power, harus diganti ke Digital Input
+  - Lihat informasi lebih detil pada bagian Ignition settings di [Set Paramter](https://wiki.teltonika-gps.com/view/FMC150_Parameter_list)
 
-setparam 101:1
+`setparam 101:1`
+
+perintah diatas mensetting input acc menggunakan Digital Input 1
+
+
  
