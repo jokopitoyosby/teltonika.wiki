@@ -24,6 +24,6 @@ perintah diatas mensetting input acc menggunakan Digital Input 1
 **Setting Jammer**
   - 50180 Priorty di buat 2 = High
   - 
-setparam 50180:2
+`setparam 50180:2`
 
  
