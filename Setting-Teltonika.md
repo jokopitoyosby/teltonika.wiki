@@ -28,4 +28,9 @@ setparam 10100:3600;10104:1;10105:0;10150:300;10200:3600;10250:300;10000:3600;10
   - 
 `setparam 50180:2`
 
+# Setting PowerCut
+  setparam 11500:2;11502:0
+  #11500:2 aktifkan mode high priority
+  #11502:0 0:mode simple, 1:mode avance, external power+kecepatan=0
+
  
