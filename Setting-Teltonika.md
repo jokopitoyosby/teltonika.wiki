@@ -20,6 +20,8 @@ setparam 10200:30;10205:30;10000:30;10005:30;10050:30;10055:30;10150:30;10155:30
 
 perintah diatas mensetting input acc menggunakan Digital Input 1
 
+# Roaming Network GSM operator code "Vehicle on STOP" parameters
+setparam 10100:3600;10104:1;10105:0;10150:300;10200:3600;10250:300;10000:3600;10005:120
 
 **Setting Jammer**
   - 50180 Priorty di buat 2 = High
