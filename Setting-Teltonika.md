@@ -93,10 +93,13 @@ setparam 10000:60;10004:1;10005:60;10050:30;10054:1;10055:30;10100:60;10104:1;10
 # setting blacklist operator provider, berikut ini daftar code operator
 
 ```
-telkomsel  51010
-indosat    51001
-axis	   51008
-xl	   51011
-im3	   51021
-3	   51089
+<table>
+<tr><td>Operator</td><td>Code</td></tr>
+<tr><td>telkomsel</td><td>51010</td></tr>
+<tr><td>indosat    </td><td>51001</td></tr>
+<tr><td>axis	   </td><td>51008</td></tr>
+<tr><td>xl	   </td><td>51011</td></tr>
+<tr><td>im3	   </td><td>51021</td></tr>
+<tr><td>3</td><td>51089</td></tr>
+</table>
 ```
