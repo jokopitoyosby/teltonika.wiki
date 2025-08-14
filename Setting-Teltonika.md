@@ -85,8 +85,8 @@ setparam 10000:120;10004:1;10005:120;10050:120;10054:1;10055:120;10100:300;10104
    <tr><td>Home</td><td>Moving</td><td>30 detik</td><td>1</td></tr>
    <tr><td>Roaming</td><td>Stop</td><td>60 detik</td><td>0</td></tr>
    <tr><td>Roaming</td><td>Moving</td><td>30 detik</td><td>0</td></tr>
-   <tr><td>Unknow</td><td>Stop</td><td>60 detik</td><td>0</td></tr>
-   <tr><td>Unknow</td><td>Moving</td><td>30 detik</td><td>0</td></tr>
+   <tr><td>Unknow</td><td>Stop</td><td>60 detik</td><td>1</td></tr>
+   <tr><td>Unknow</td><td>Moving</td><td>30 detik</td><td>1</td></tr>
 </table>
 
 ```
