@@ -79,6 +79,16 @@ setparam 10000:120;10004:1;10005:120;10050:120;10054:1;10055:120;10100:300;10104
 ```
 
 # setting interval
+<table>
+   <tr><td>Network></td><td>Status</td><td>Interval Update</td><td>Send Data</td></tr>
+</table>
+- Home Network (Moving 30 detik,send data 1
+- Home Stop 60 detik, send data 1
+- Roaming Moving 30 detik, send data 0
+- Roaming Stop 60 detik, send data 0
+- Unknow NetworkMoving 30 detik, send data 0
+- Roaming Stop 60 detik, send data 0
+
 
 ```
 setparam 10000:60;10004:1;10005:60;10050:30;10054:1;10055:30;10100:60;10104:1;10105:60;10150:30;10154:1;10155:0;10200:60;10204:1;10205:60;10250:60;10254:1;10255:60
