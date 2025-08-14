@@ -92,7 +92,6 @@ setparam 10000:60;10004:1;10005:60;10050:30;10054:1;10055:30;10100:60;10104:1;10
 
 # setting blacklist operator provider, berikut ini daftar code operator
 
-```
 <table>
 <tr><td>Operator</td><td>Code</td></tr>
 <tr><td>telkomsel</td><td>51010</td></tr>
@@ -102,4 +101,3 @@ setparam 10000:60;10004:1;10005:60;10050:30;10054:1;10055:30;10100:60;10104:1;10
 <tr><td>im3	   </td><td>51021</td></tr>
 <tr><td>3</td><td>51089</td></tr>
 </table>
-```
