@@ -73,12 +73,9 @@ setparam 10100:300;10104:1;10105:0
 setparam 10150:300;10154:1;10155:0
 ```
 
-# setting interval
-```
-setparam 10000:120;10004:1;10005:120;10050:120;10054:1;10055:120;10100:300;10104:1;10105:0;10150:300;10154:1;10155:0;11500:2;11502:0;101:1;10200:300;10204:1;10205:300;10250:300;10254:1;10255:0	
-```
 
-# setting interval
+
+# setting interval update posisi kendaraan ke servergps
 <table>
    <tr><td>Network</td><td>Status</td><td>Interval Update</td><td>Send Data</td></tr>
    <tr><td>Home</td><td>Stop</td><td>60 detik</td><td>1</td></tr>
@@ -91,4 +88,15 @@ setparam 10000:120;10004:1;10005:120;10050:120;10054:1;10055:120;10100:300;10104
 
 ```
 setparam 10000:60;10004:1;10005:60;10050:30;10054:1;10055:30;10100:60;10104:1;10105:60;10150:30;10154:1;10155:0;10200:60;10204:1;10205:60;10250:60;10254:1;10255:60
+```
+
+# setting blacklist operator provider, berikut ini daftar code operator
+
+```
+telkomsel  51010
+indosat    51001
+axis	   51008
+xl	   51011
+im3	   51021
+3	   51089
 ```
