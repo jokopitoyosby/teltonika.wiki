@@ -101,3 +101,6 @@ setparam 10000:60;10004:1;10005:60;10050:30;10054:1;10055:30;10100:60;10104:1;10
 <tr><td>im3	   </td><td>51021</td></tr>
 <tr><td>3</td><td>51089</td></tr>
 </table>
+
+# Contoh setting blacking semua operator kecuali telkomsel
+setparam 5500:51001;5501:51001;5502:51008;5503:51011;5504:51021;5505:51089
