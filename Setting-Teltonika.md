@@ -78,12 +78,12 @@ setparam 10150:300;10154:1;10155:0
 # setting interval update posisi kendaraan ke servergps
 <table>
    <tr><td>Network</td><td>Status</td><td>Code</td><td>MinPeriode</td><td>Send Periode</td><td>Min Saved Records</td></tr>
-   <tr><td>Home</td><td>Stop</td><td>10000 (Min Period) =,10004(Min Saved Records), 10005(Send Periode)</td><td>300 detik</td><td>60 detik</td><td>1</td></tr>
-   <tr><td>Home</td><td>Moving</td><td>10050(Min Period) =,10054(Min Saved Records), 10055(Send Periode)</td><td>300detik</td><td>30 detik</td><td>1</td></tr>
-   <tr><td>Roaming</td><td>Stop</td><td>10100(Min Period) =,10104(Min Saved Records), 10105(Send Periode)</td><td>300detik</td><td>60 detik</td><td>0</td></tr>
-   <tr><td>Roaming</td><td>Moving</td><td>10150(Min Period) =,10154(Min Saved Records), 10155(Send Periode)</td><td>300detik</td><td>30 detik</td><td>0</td></tr>
-   <tr><td>Unknow</td><td>Stop</td><td>10200(Min Period) =,10204(Min Saved Records), 10205(Send Periode)</td><td>300detik</td><td>60 detik</td><td>1</td></tr>
-   <tr><td>Unknow</td><td>Moving</td><td>10250(Min Period) =,10254(Min Saved Records), 10255(Send Periode)</td><td>300detik</td><td>30 detik</td><td>1</td></tr>
+   <tr><td>Home</td><td>Stop</td><td>10000 (Min Period) =,10004(Min Saved Records), 10005(Send Periode)</td><td>300 detik</td><td>10005 - 60 detik</td><td>1</td></tr>
+   <tr><td>Home</td><td>Moving</td><td>10050(Min Period) =,10054(Min Saved Records), 10055(Send Periode)</td><td>300detik</td><td>10055 - 30 detik</td><td>1</td></tr>
+   <tr><td>Roaming</td><td>Stop</td><td>10100(Min Period) =,10104(Min Saved Records), 10105(Send Periode)</td><td>300detik</td><td>10105 - 60 detik</td><td>0</td></tr>
+   <tr><td>Roaming</td><td>Moving</td><td>10150(Min Period) =,10154(Min Saved Records), 10155(Send Periode)</td><td>300detik</td><td>10155 - 30 detik</td><td>0</td></tr>
+   <tr><td>Unknow</td><td>Stop</td><td>10200(Min Period) =,10204(Min Saved Records), 10205(Send Periode)</td><td>300detik</td><td>10205 - 60 detik</td><td>1</td></tr>
+   <tr><td>Unknow</td><td>Moving</td><td>10250(Min Period) =,10254(Min Saved Records), 10255(Send Periode)</td><td>300detik</td><td>10255 - 30 detik</td><td>1</td></tr>
 </table>
 
 ```
