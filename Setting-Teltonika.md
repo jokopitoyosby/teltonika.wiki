@@ -83,7 +83,7 @@ setparam 10150:300;10154:1;10155:0
    <tr><td>Roaming</td><td>Stop</td><td>10100:300</td><td>10104:0</td><td>10105:60</td></tr>
    <tr><td>Roaming</td><td>Moving</td><td>10150:300</td><td>10154:0</td><td>10155:30</td></tr>
    <tr><td>Unknow</td><td>Stop</td><td>10200:300</td><td>10204:1</td><td>10205:120</td></tr>
-   <tr><td>Unknow</td><td>Moving</td><td>10250:300</td><td>10254:1</td><td>10205:30</td></tr>
+   <tr><td>Unknow</td><td>Moving</td><td>10250:300</td><td>10254:1</td><td>10255:30</td></tr>
 </table>
 
 ```
