@@ -33,47 +33,6 @@ setparam 10100:3600;10104:1;10105:0;10150:300;10200:3600;10250:300;10000:3600;10
   #11500:2 aktifkan mode high priority
   #11502:0 0:mode simple, 1:mode avance, external power+kecepatan=0
 
- # Home Network GSM operator code "Vehicle on STOP" parameters
-```
-10000	Uint16	3600	0	2592000	Min Period
-10004	Uint8	1	1	255	Min Saved Records
-10005	Uint16	120	0	2592000	Send Period
-
-setparam 10000:120;10004:1;10005:120
-```
-
-# Home Network GSM operator code "Vehicle MOVING" parameters
-```
-10050	Uint16	300	0	2592000	Min Period
-10051	Uint16	100	0	65535	Min Distance
-10052	Uint8	10	0	180	Min Angle
-10053	Uint8	10	0	100	Min Speed Delta
-10054	Uint8	1	1	255	Min Saved Records
-10055	Uint16	120	0	2592000	Send Period
-setparam 10050:120;10054:1;10055:120
-```
-# Roaming Network GSM operator code "Vehicle on STOP" parameters
-```
-10100	Uint16	3600	0	2592000	Min Period
-10104	Uint8	1	1	255	Min Saved Records
-10105	Uint16	0	0	2592000	Send Period
-
-setparam 10100:300;10104:1;10105:0
-```
-
-#Roaming Network GSM operator code "Vehicle MOVING" parameters
-```
-10150	Uint16	300	0	2592000	Min Period
-10151	Uint16	100	0	65535	Min Distance
-10152	Uint8	10	0	180	Min Angle
-10153	Uint8	10	0	100	Min Speed Delta
-10154	Uint8	1	1	255	Min Saved Records
-10155	Uint16	0	0	2592000	Send Period
-
-setparam 10150:300;10154:1;10155:0
-```
-
-
 
 # setting interval update posisi kendaraan ke servergps
 <table>
@@ -87,7 +46,7 @@ setparam 10150:300;10154:1;10155:0
 </table>
 
 ```
-setparam 10000:180,10004:1,10005:300,10050:60,10054:1,10055:60,10100:3600,	10104:0,10105:60,10150:300,10154:1,10155:60,10200:240,10204:1,10205:180,10250:300,10254:1,10255:30```
+setparam 10000:180,10004:1,10005:300,10050:60,10054:1,10055:60,10100:3600,	10104:0,10105:60,10150:300,10154:1,10155:60,10200:240,10204:1,10205:180,10250:300,10254:1,10255:60```
 
 # setting blacklist operator provider, berikut ini daftar code operator
 
