@@ -1,16 +1,9 @@
 **Setting PAS**
 ```
-//Interval update saat kendaran diam, 10000:60 //min periode
-//Interval update saat kendaran diam, 10005:60 //send periode
-//Interval update saat kendaran bergerak, 10050:60 //min periode
-//Interval update saat kendaran bergerak, 10055:60 //send periode
-
-**setparam 2004:servergpstracker.com;2005:8013;2006:0;102:0;10000:60;10005:60;10050:60;10055:60**
+**setparam 2004:servergpstracker.com;2005:8013;2006:0;102:0**
 ```
 
-**Setting Interval***
 
-setparam 10200:30;10205:30;10000:30;10005:30;10050:30;10055:30;10150:30;10155:30;10250:30;10255:30
 
 **Setting Input ACC/Ignition SOurce**
   - catatan, default input ACC dengan mendeteksi External Power, harus diganti ke Digital Input
@@ -47,9 +40,13 @@ setparam 10100:3600;10104:1;10105:0;10150:300;10200:3600;10250:300;10000:3600;10
 
 ```
 setparam 2004:twingps.com;2005:8012;2006:0;102:0
-setparam 10000:180;10004:1;10005:300;10050:60;10054:1;10055:60
-setparam 10100:3600;10104:1;10105:0;10150:300;10154:1;10155:60
-setparam 10200:240;10204:1;10205:180;10250:300;10254:1;10255:60
+//unknow stop && move
+setparam 10200:240;10204:1;10205:180;10250:40;10254:1;10255:40;10251:500;10252:35;10253:0
+//home stop && move
+setparam 10000:180;10004:1;10005:300;10050:50;10051:500;10052:35;10053:0;10054:1;10055:50
+//roaming stop && move
+setparam 10100:3600;10104:1;10105:0;10150:300;10151:1000;10152:35;10153:0;10154:1;10155:60
+
 
 ```
 
